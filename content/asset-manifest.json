@@ -1,0 +1,25 @@
+{
+  "bucket": "site-assets",
+  "projectId": "c0ea55e1-2127-4c1e-b1fc-b3f9fad0f26d",
+  "ref": "",
+  "images": {
+    "section-about": "https://images.unsplash.com/photo-1758307390525-46a0825d4e50?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw2fHxlbGVnYW50JTIwbHV4dXJ5JTIwZXZlbnQlMjB0YWJsZSUyMHNldHRpbmd8ZW58MXwwfHx8MTc4MTAzOTcxM3ww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "og-image": "https://images.unsplash.com/photo-1602468690798-0820b3ec6ee7?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw1fHxsdXh1cnklMjBldmVudCUyMGRlY29yJTIwZmxvcmFsJTIwY2VudGVycGllY2V8ZW58MXwwfHx8MTc4MTAzOTcxM3ww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&auto=format",
+    "service-corporate": "https://images.unsplash.com/photo-1651313949559-d1cd72300a19?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwyfHxlbGVnYW50JTIwY29ycG9yYXRlJTIwZ2FsYSUyMGV2ZW50fGVufDF8MHx8fDE3ODEwMzk3MTN8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-weddings": "https://images.unsplash.com/photo-1780304264486-c46ce6344963?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjB3ZWRkaW5nJTIwY2VyZW1vbnklMjBkZWNvcnxlbnwxfDB8fHwxNzgxMDM5NzEzfDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-cta": "https://images.unsplash.com/photo-1751257576155-9f25d26fb6ef?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw3fHxsdXh1cnklMjB3ZWRkaW5nJTIwcmVjZXB0aW9uJTIwZXZlbmluZyUyMGdsb3d8ZW58MXwwfHx8MTc4MTAzOTcxM3ww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "showcase-3": "https://images.unsplash.com/photo-1731000015886-2c096ac50915?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxMHx8bHV4dXJ5JTIwaW50ZXJpb3IlMjBkZWNvciUyMGJsdXNoJTIwdG9uZXN8ZW58MXwxfHx8MTc4MTAzOTcxNHww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-interior": "https://images.unsplash.com/photo-1628744876497-eb30460be9f6?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBpbnRlcmlvciUyMGxpdmluZyUyMHJvb20lMjBzdGFnaW5nfGVufDF8MHx8fDE3ODEwMzk3MTR8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "showcase-1": "https://images.unsplash.com/photo-1553705426-c702161740bb?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw4fHxsdXh1cnklMjB3ZWRkaW5nJTIwdGFibGVzY2FwZSUyMGNhbmRsZXN8ZW58MXwxfHx8MTc4MTAzOTcxNHww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-floral": "https://images.unsplash.com/photo-1758307390525-46a0825d4e50?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBmbG9yYWwlMjB0YWJsZXNjYXBlJTIwYXJyYW5nZW1lbnR8ZW58MXwwfHx8MTc4MTAzOTcxNHww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "showcase-2": "https://images.unsplash.com/photo-1762765684810-b734486c5eda?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw5fHxlbGVnYW50JTIwZXZlbnQlMjBoYWxsJTIwZHJhcGVkJTIwY2VpbGluZ3xlbnwxfDB8fHwxNzgxMDM5NzE0fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "showcase-4": "https://images.unsplash.com/photo-1710587385309-f264b4d503cd?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxfHxvcHVsZW50JTIwZmxvcmFsJTIwaW5zdGFsbGF0aW9uJTIwZXZlbnR8ZW58MXwwfHx8MTc4MTAzOTcxNXww&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "scene-1-start": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/c0ea55e1-2127-4c1e-b1fc-b3f9fad0f26d/images/scene-1-start.png",
+    "scene-1-end": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/c0ea55e1-2127-4c1e-b1fc-b3f9fad0f26d/images/scene-1-end.png"
+  },
+  "videos": {
+    "scene-1": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/c0ea55e1-2127-4c1e-b1fc-b3f9fad0f26d/videos/scene-1.mp4"
+  },
+  "frames": {},
+  "updatedAt": "2026-06-09T21:19:38.786Z"
+}

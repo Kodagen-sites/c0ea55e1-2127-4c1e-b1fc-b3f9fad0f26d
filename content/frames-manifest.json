@@ -1,0 +1,9 @@
+{
+  "frameCount": 192,
+  "frameDir": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/c0ea55e1-2127-4c1e-b1fc-b3f9fad0f26d/frames/scene-1",
+  "frameUrlTemplate": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/c0ea55e1-2127-4c1e-b1fc-b3f9fad0f26d/frames/scene-1/frame-{NNNN}.jpg",
+  "fps": 24,
+  "width": 1280,
+  "sceneId": "scene-1",
+  "storage": "supabase"
+}

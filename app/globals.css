@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #fdf5f2;
+  --color-surface: #f4c9c1;
+  --color-primary: #3b3236;
+  --color-accent: #f4c9c1;
+  --color-ink: #191418;
+  --color-fg: #3b3236;
+
+  /* Consumed by shared primitives (ScrollCanvas loader, HeroScrollText). */
+  --bg-color: #191418;
+  --fg-color: #fdf5f2;
+  --color-cream: #fdf5f2;
+  --color-terracotta: #f4c9c1;
+}
+
+* {
+  border-color: rgba(59, 50, 54, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-body), "Work Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: var(--color-bg);
+}
+
+.font-display {
+  font-family: var(--font-display), "Instrument Serif", serif;
+}
+
+.section-pad {
+  padding-top: clamp(48px, 6vw, 96px);
+  padding-bottom: clamp(48px, 6vw, 96px);
+}

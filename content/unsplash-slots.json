@@ -1,0 +1,13 @@
+[
+  { "slot": "section-about", "keyword": "elegant luxury event table setting", "orientation": "landscape" },
+  { "slot": "section-cta", "keyword": "luxury wedding reception evening glow", "orientation": "landscape" },
+  { "slot": "og-image", "keyword": "luxury event decor floral centerpiece", "orientation": "landscape", "w": 1200, "h": 630 },
+  { "slot": "service-weddings", "keyword": "luxury wedding ceremony decor", "orientation": "landscape" },
+  { "slot": "service-corporate", "keyword": "elegant corporate gala event", "orientation": "landscape" },
+  { "slot": "service-interior", "keyword": "luxury interior living room staging", "orientation": "landscape" },
+  { "slot": "service-floral", "keyword": "luxury floral tablescape arrangement", "orientation": "landscape" },
+  { "slot": "showcase-1", "keyword": "luxury wedding tablescape candles", "orientation": "portrait" },
+  { "slot": "showcase-2", "keyword": "elegant event hall draped ceiling", "orientation": "landscape" },
+  { "slot": "showcase-3", "keyword": "luxury interior decor blush tones", "orientation": "portrait" },
+  { "slot": "showcase-4", "keyword": "opulent floral installation event", "orientation": "landscape" }
+]
